@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube 다운로더</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>YouTube 다운로더</h1>
+    <p class="subtitle">YouTube 영상을 고화질로 다운로드하세요</p>
+
+    <div class="input-group">
+      <input type="text" id="urlInput" placeholder="YouTube 링크를 붙여넣으세요" />
+      <button id="searchBtn">검색</button>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <span>영상 정보를 가져오는 중...</span>
+    </div>
+
+    <div id="videoInfo" class="video-info hidden">
+      <img id="thumbnail" alt="썸네일" />
+      <div class="video-details">
+        <h2 id="videoTitle"></h2>
+        <p id="videoAuthor"></p>
+        <p id="videoDuration"></p>
+
+        <div class="download-section">
+          <select id="qualitySelect">
+            <option value="">화질을 선택하세요</option>
+          </select>
+          <button id="downloadBtn" disabled>다운로드</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="downloadProgress" class="progress hidden">
+      <span>다운로드 중...</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
